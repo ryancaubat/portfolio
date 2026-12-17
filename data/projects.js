@@ -5,7 +5,7 @@ const projects = [
     description: "A multi-page directory where you can browse students and open each profile.",
     category: "Lab activity",
     techStack: ["Next.js", "Tailwind CSS", "JavaScript"],
-    github: "https://github.com/your-username/student-directory",
+    github: "https://github.com/ryancaubat/student-directory",
     live: null,
   },
   {
@@ -14,7 +14,7 @@ const projects = [
     description: "Add, complete, and delete tasks. The task list is managed with useState.",
     category: "Lab activity",
     techStack: ["Next.js", "React", "useState"],
-    github: "https://github.com/your-username/task-tracker",
+    github: "https://github.com/ryancaubat/task-tracker",
     live: null,
   },
   {
@@ -23,7 +23,7 @@ const projects = [
     description: "This site. It has four pages, a theme toggle, a project filter, and a validated contact form.",
     category: "Final project",
     techStack: ["Next.js", "Tailwind CSS", "Vercel"],
-    github: "https://github.com/your-username/portfolio",
+    github: "https://github.com/ryancaubat/portfolio",
     live: "https://your-portfolio.vercel.app",
   },
 ];
