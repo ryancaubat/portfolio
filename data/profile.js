@@ -14,8 +14,7 @@ const profile = {
     "Keep learning new tools and share what I build.",
   ],
   socials: [
-    { id: 1, label: "GitHub", href: "https://github.com/your-username" },
-    { id: 2, label: "LinkedIn", href: "https://linkedin.com/in/your-username" },
+    { id: 1, label: "GitHub", href: "https://github.com/ryancaubat" },
   ],
 };
 
