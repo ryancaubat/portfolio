@@ -48,7 +48,7 @@ portfolio/
 ## Setup and Run
 
 1. Install Node.js and npm.
-2. Clone the repository: `git clone https://github.com/your-username/portfolio.git`
+2. Clone the repository: `git clone https://github.com/ryancaubat/portfolio.git`
 3. Go into the folder: `cd portfolio`
 4. Install packages: `npm install`
 5. Start the dev server: `npm run dev`
@@ -63,4 +63,4 @@ portfolio/
 
 ## Author
 
-Your Name - BSIT student
+Ryan James Caubat - BSIT student    
